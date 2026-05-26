@@ -1,0 +1,298 @@
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem; /* Default for desktop */
+}
+
+/* Section anchor fix */
+.section-offset {
+  scroll-margin-top: 7rem; /* Match scroll-padding-top */
+}
+/*Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f2ece3;
+  color: #2e2b29;
+}
+
+/* Navbar */
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  background-color: #2e2b29;
+  color: #f2ece3;
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  animation: fadeSlideDown 3s ease-out forwards;
+  left: 0;
+}
+
+.title {
+  font-family: cursive;
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #f2ece3;
+}
+
+.navigations {
+  display: flex;
+  gap: 2rem;
+}
+
+.navigations a {
+  text-decoration: none;
+  color: #f2ece3;
+  font-size: 1.6rem;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+.navigations a:hover {
+  background-color: #4a5a3f;
+  color: #f2ece3;
+  border-radius: 5px;
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Hero Section */
+.hero {
+  background-image: url("hero.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/*  Overlay for soft dark tint */
+.overlay {
+  background-color: rgba(46, 43, 41, 0.4);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*  Centered Hero Text Box */
+.center {
+  background-color: #f2ece3;
+  padding: 3rem 5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  animation: fadeSmalltoLarge 1.5s ease-in forwards;
+}
+
+.center h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #2e2b29;
+  animation: fontsizeh 1.5s ease-in forwards;
+}
+
+.center p {
+  font-size: 1.6rem;
+  color: #2e2b29;
+  animation: fontsizep 1.5s ease-in forwards;
+}
+
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSmalltoLarge {
+  from {
+    opacity: 0;
+    padding: 1rem 3rem;
+  }
+  to {
+    opacity: 1;
+    padding: 3rem 5rem;
+  }
+}
+
+@keyframes fontsizeh {
+  from {
+    opacity: 0;
+    font-size: 1rem;
+  }
+  to {
+    opacity: 1;
+    font-size: 3rem;
+  }
+}
+
+@keyframes fontsizep {
+  from {
+    opacity: 0;
+    font-size: 0.2rem;
+  }
+  to {
+    opacity: 1;
+    font-size: 1.6rem;
+  }
+}
+
+/* 📬 Subscribe Section */
+.subscribe-section {
+  background: linear-gradient(120deg, #f2ece3 60%, #fafafa 100%);
+  padding: 4rem 1.5rem 4.5rem 1.5rem;
+  text-align: center;
+  border-radius: 32px;
+  box-shadow: 0 8px 32px rgba(46, 43, 41, 0.08);
+  margin: 3rem auto 0 auto;
+  max-width: 600px;
+  position: relative;
+}
+.subscribe-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  color: #2e2b29;
+  margin-bottom: 0.7rem;
+  letter-spacing: 1px;
+}
+.subscribe-section p {
+  color: #4a5a3f;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+.subscribe-form input[type="email"] {
+  padding: 0.8rem 1.2rem;
+  border: 2px solid #a77255;
+  border-radius: 24px;
+  font-size: 1rem;
+  outline: none;
+  background: #fafafa;
+  color: #2e2b29;
+  transition: border 0.2s;
+  width: 240px;
+  max-width: 90vw;
+}
+.subscribe-form input[type="email"]:focus {
+  border-color: #4a5a3f;
+}
+.subscribe-form button {
+  padding: 0.8rem 2rem;
+  background: linear-gradient(90deg, #a77255 60%, #4a5a3f 100%);
+  color: #fafafa;
+  border: none;
+  border-radius: 24px;
+  font-size: 1rem;
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #a7725522;
+  transition: background 0.2s, transform 0.2s;
+}
+.subscribe-form button:hover {
+  background: linear-gradient(90deg, #4a5a3f 60%, #a77255 100%);
+  transform: scale(1.04);
+}
+.subscribe-success {
+  color: #4a5a3f;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  font-weight: bold;
+}/* GLOBAL SCROLL FIX */
+
+
+/* MOBILE FIXES */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 14rem; 
+  }
+
+  .section-offset {
+    scroll-margin-top: 14rem;
+    padding-top: 1rem;
+  }
+
+  .main {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 2rem;
+    height: auto;
+  }
+
+  .navigations {
+    flex-wrap: wrap;
+    gap: 1rem;
+    height: auto;
+    padding: 1rem 0;
+  }
+
+  .navigations a {
+    font-size: 1.2rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .hero {
+    padding-top: 14rem; /* to push it below fixed navbar */
+  }
+
+  .center {
+    margin-top: 2rem;
+    width: 90%;
+    height: auto;
+  }
+  .center h1{
+    animation: fontsizeh 1.5s ease-in forwards;
+  }
+    .center p {
+        animation: fontsizep 1.5s ease-in forwards;
+    }
+  @keyframes fontsizeh {
+  from {
+    opacity: 0;
+    font-size: 5px;
+  }
+  to {
+    opacity: 1;
+    font-size: 25px;
+  }
+}
+
+@keyframes fontsizep {
+  from {
+    opacity: 0;
+    font-size: 3px;
+  }
+  to {
+    opacity: 1;
+    font-size: 20px;
+  }
+
+}
+}
